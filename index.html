@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Burger Lin × OK!i!N — Amigos Collection</title>
+  <meta name="description" content="漢堡林 Burger Lin × 福岡藝術家 OK!i!N 聯名 Amigos Collection 商品展示。">
+  <link rel="icon" href="assets/images/eyes-red.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Stardos+Stencil:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <nav class="main-nav" aria-label="主選單">
+        <a href="#collection">商品</a>
+        <a href="#about">關於聯名</a>
+      </nav>
+      <button class="nav-toggle" aria-label="開啟選單" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="hero-text">
+        <h1 class="hero-title">
+          <img src="assets/images/amigos-title.png" alt="AMIGOS — BURGERLIN × OK!i!N">
+        </h1>
+        <p class="hero-sub">漢堡林 x 福岡藝術家 OK!i!N 聯名系列</p>
+        <a id="order-link" class="link-more" href="#collection">VIEW ALL PRODUCTS <span aria-hidden="true">›</span></a>
+      </div>
+      <div class="hero-photos">
+        <img src="assets/images/thumbs/top/000012.jpg" alt="Amigos Collection 穿搭">
+        <img src="assets/images/thumbs/top/000032-2.jpg" alt="Amigos Collection T-SHIRT 背面圖案">
+        <img src="assets/images/thumbs/top/000037-3.jpg" alt="Amigos Collection T-SHIRT 與托特包">
+      </div>
+    </section>
+
+    <section id="collection" class="section">
+      <div class="section-head">
+        <h2 class="section-title stencil">COLLECTION</h2>
+        <p class="section-sub">商品一覽</p>
+      </div>
+      <div id="collection-groups"></div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="about-inner">
+        <img class="about-eyes" src="assets/images/eyes-red.png" alt="" aria-hidden="true">
+        <h2 class="section-title stencil">ABOUT</h2>
+        <p class="about-lead">BURGER LIN <span class="x">×</span> OK!i!N</p>
+        <div class="about-cols">
+          <div>
+            <h3>漢堡林 Burger Lin</h3>
+            <p>來自台灣的漢堡店。以歌舞伎臉譜為招牌形象，用一顆顆用心做的漢堡，陪大家度過每一餐。</p>
+          </div>
+          <div>
+            <h3>OK!i!N</h3>
+            <p>來自福岡的藝術家。這次為漢堡林畫出一群愛吃漢堡的 Amigos，熱熱鬧鬧地爬上 T 恤、托特包與鑰匙圈。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <img class="footer-logo" src="assets/images/logo.png" alt="漢堡林 Burger Lin">
+    <p class="footer-copy">© <span id="year"></span> Burger Lin 漢堡林. All rights reserved.</p>
+  </footer>
+
+  <!-- 款式及尺寸表視窗 -->
+  <div id="info-modal" class="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="info-title">
+      <button class="modal-close" data-close aria-label="關閉">×</button>
+      <div id="info-body"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
