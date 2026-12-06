@@ -3,9 +3,9 @@
   照片放在 assets/images/thumbs/<folder>/，檔名不含副檔名 .jpg。
 */
 window.SITE = {
-  // 「VIEW ALL PRODUCTS」連結：之後貼上 Google 表單網址即可，例如 "https://forms.gle/xxxx"
+  // 「點此訂購周邊商品」連結：之後貼上 Google 表單網址即可，例如 "https://forms.gle/xxxx"
   // 留空時，點擊會捲動到商品區。
-  orderFormUrl: ""
+  orderFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSch4cXx8MuDxFt6IaLnUaPVnMEXWabt3WJzFZR-knphXvpbBA/viewform"
 };
 
 /*
@@ -42,7 +42,7 @@ window.COLLECTION = [
         }
       ]
     },
-    photos: ["cover/000016-3", "000001", "000011-3", "000027-3", "000009-2", "000010", "000017", "000026", "000016", "000014", "000016-2"]
+    photos: ["000016-3", "000001", "000009-2", "000017", "000016-2", "000027-2"]
   },
   {
     folder: "goods",
@@ -63,6 +63,6 @@ window.COLLECTION = [
         }
       ]
     },
-    photos: ["cover/000037-3", "000024-2--", "000025-2", "000038-2", "000029-2", "000036", "000037", "000011"]
+    photos: ["000024-2--", "000025-2", "000029-2", "000036", "000037", "000011"]
   }
 ];

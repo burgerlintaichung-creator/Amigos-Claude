@@ -96,5 +96,4 @@
     toggle.setAttribute("aria-expanded", false);
   });
 
-  $("#year").textContent = new Date().getFullYear();
 })();

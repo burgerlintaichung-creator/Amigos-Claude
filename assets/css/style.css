@@ -6,7 +6,8 @@
   --bg-soft: #f6f6f4;
   --max: 1440px;
   --font: "Noto Sans TC", "Taipei Sans TC", "Microsoft JhengHei", sans-serif;
-  --stencil: "Stardos Stencil", "Stencil Std", Impact, sans-serif;
+  --hand: "Chewy", "Noto Sans TC", sans-serif;
+  --brown: #6b2a14;        /* AMIGOS 標題的咖啡色 */
 }
 
 * { box-sizing: border-box; }
@@ -22,7 +23,7 @@ body {
 img { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; padding: 0; }
-.stencil { font-family: var(--stencil); font-weight: 700; letter-spacing: .04em; }
+.hand { font-family: var(--hand); font-weight: 400; color: var(--brown); letter-spacing: .03em; }
 .x { color: var(--red); }
 
 /* ---------- Header ---------- */
@@ -70,8 +71,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 /* ---------- Sections ---------- */
 .section { max-width: var(--max); margin: 0 auto; padding: 96px 40px 24px; }
 .section-head { text-align: center; margin-bottom: 40px; }
-.section-title { margin: 0; font-size: clamp(40px, 5vw, 64px); line-height: 1; }
-.section-sub { margin: 10px 0 0; color: var(--gray); letter-spacing: .3em; font-size: 14px; }
+.section-title { margin: 0; font-size: clamp(48px, 6vw, 80px); line-height: 1; }
 
 /* ---------- Collection ---------- */
 .collection-group + .collection-group { margin-top: 80px; }
@@ -81,7 +81,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 .group-title {
   margin: 0; display: flex; flex-direction: column; gap: 2px;
-  font-size: 22px; font-weight: 700; letter-spacing: .1em; line-height: 1.5;
+  font-size: 22px; font-weight: 400; color: #555; letter-spacing: .08em; line-height: 1.5;  /* 與主視覺副標相同字體與顏色 */
 }
 .group-head { align-items: flex-end; }
 .group-item { display: inline-flex; align-items: baseline; gap: 14px; }
@@ -122,20 +122,10 @@ body.modal-open { overflow: hidden; }
 .size-chart thead th:first-child { text-align: left; }
 @keyframes fade { from { opacity: 0; } }
 @keyframes pop { from { opacity: 0; transform: translateY(12px); } }
-.photo-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.photo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .photo-grid img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; background: var(--bg-soft); }
+.collection { padding-bottom: 96px; }
 
-/* ---------- About ---------- */
-.about { padding-bottom: 96px; }
-.about-inner {
-  background: var(--bg-soft); text-align: center;
-  padding: 72px 40px; position: relative;
-}
-.about-eyes { width: 110px; margin: 0 auto 20px; }
-.about-lead { margin: 12px 0 40px; font-weight: 700; letter-spacing: .3em; font-size: 14px; }
-.about-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; max-width: 880px; margin: 0 auto; text-align: left; }
-.about-cols h3 { margin: 0 0 8px; font-size: 18px; font-weight: 900; border-left: 4px solid var(--red); padding-left: 12px; }
-.about-cols p { margin: 0; color: #444; font-size: 15px; }
 
 /* ---------- Footer ---------- */
 .site-footer { border-top: 1px solid var(--line); padding: 56px 40px 40px; text-align: center; }
@@ -158,9 +148,8 @@ body.modal-open { overflow: hidden; }
   .main-nav a { padding: 16px 20px; border-top: 1px solid var(--line); }
   .hero { grid-template-columns: 1fr; padding: 40px 20px 24px; gap: 32px; }
   .section { padding: 72px 20px 16px; }
+  .collection { padding-bottom: 64px; }
   .photo-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
-  .about-inner { padding: 56px 24px; }
-  .about-cols { grid-template-columns: 1fr; gap: 28px; }
   .modal { padding: 16px; }
   .modal-dialog { padding: 40px 20px 28px; }
 }
