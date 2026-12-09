@@ -122,7 +122,7 @@ body.modal-open { overflow: hidden; }
 .size-chart thead th:first-child { text-align: left; }
 @keyframes fade { from { opacity: 0; } }
 @keyframes pop { from { opacity: 0; transform: translateY(12px); } }
-.photo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.photo-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .photo-grid img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; background: var(--bg-soft); }
 .collection { padding-bottom: 96px; }
 
@@ -134,7 +134,7 @@ body.modal-open { overflow: hidden; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1100px) {
-  .photo-grid { grid-template-columns: repeat(3, 1fr); }
+  .photo-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 860px) {
   .header-inner { padding: 0 20px; gap: 0; justify-content: space-between; }

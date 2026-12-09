@@ -24,7 +24,7 @@ window.COLLECTION = [
     info: {
       linkText: "款式及尺寸表",
       sections: [
-        { h: "款式 Style", rows: [["方型設計款", "黑 Black／白 White"], ["大漢堡款", "黑 Black／白 White"]] },
+        { h: "款式 Style", rows: [["方圖設計款", "黑 Black／白 White"], ["大漢堡款", "黑 Black／白 White"]] },
         { h: "尺寸 Available Size", tags: ["M", "L", "XL"] },
         { h: "材質 Fabric", text: ["棉 100%／100% Cotton", "高密度精梳棉"] },
         {
@@ -42,27 +42,27 @@ window.COLLECTION = [
         }
       ]
     },
-    photos: ["000016-3", "000001", "000009-2", "000017", "000016-2", "000027-2"]
+    photos: ["000016-3", "000009-2", "000017", "000016-2"]
   },
   {
     folder: "goods",
     items: [
-      { zh: "托特包", en: "TOTE BAG", price: "$219" },
-      { zh: "鑰匙圈", en: "KEY CHAIN", price: "$119" }
+      { zh: "托特包", en: "TOTE BAG", price: "$249" },
+      { zh: "鑰匙圈", en: "KEY CHAIN", price: "$129" }
     ],
     info: {
       linkText: "款式及尺寸表",
       sections: [
         {
-          h: "TOTE BAG　$219",
-          rows: [["顏色 Color", "米色 Beige"], ["尺寸 Size", "35 × 40 cm"], ["材質 Fabric", "100% 尼龍 Nylon"]]
+          h: "TOTE BAG　$249",
+          rows: [["顏色 Color", "米色 Beige"], ["尺寸 Size", "35 × 40 cm，提把 27 cm"], ["材質 Fabric", "100% 尼龍 Nylon"]]
         },
         {
-          h: "KEY CHAIN　$119",
+          h: "KEY CHAIN　$129",
           rows: [["款式 Style", "共三款"], ["出貨方式", "盲包・隨機出貨"]]
         }
       ]
     },
-    photos: ["000024-2--", "000025-2", "000029-2", "000036", "000037", "000011"]
+    photos: ["000024-2--", "000025-2", "000029-2", "000011"]
   }
 ];
