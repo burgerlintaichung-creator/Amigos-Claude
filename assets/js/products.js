@@ -5,7 +5,7 @@
 window.SITE = {
   // 「點此訂購周邊商品」連結：之後貼上 Google 表單網址即可，例如 "https://forms.gle/xxxx"
   // 留空時，點擊會捲動到商品區。
-  orderFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSch4cXx8MuDxFt6IaLnUaPVnMEXWabt3WJzFZR-knphXvpbBA/viewform"
+  orderFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfv_Hmk5TehGTcPH7G6exkJj0gqANu2tD0vgkLk8Q2rABOloA/viewform?usp=dialog"
 };
 
 /*
